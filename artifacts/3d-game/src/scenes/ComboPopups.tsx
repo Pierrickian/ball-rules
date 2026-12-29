@@ -107,12 +107,11 @@ export function ComboPopups({ events }: ComboPopupsProps) {
               style={{
                 fontSize: comboFontSize(p.tier),
                 lineHeight: 1.05,
-                ...(p.label.toLowerCase() === "amazing"
-                  ? { fontFamily: "'Arial Black', Impact, sans-serif", letterSpacing: "0.06em", textTransform: "uppercase" as const }
-                  : {}),
+                fontFamily: "'Arial Black', Impact, sans-serif",
+                letterSpacing: "0.06em",
               }}
             >
-              {p.label}
+              {p.label.charAt(0).toUpperCase() + p.label.slice(1)}
             </div>
             <div style={{ fontSize: 16, marginTop: 3, color: "rgba(157, 224, 255, 0.9)" }}>x{p.streak}</div>
           </div>
